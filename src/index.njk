@@ -1,0 +1,50 @@
+---
+layout: layout.njk
+---
+
+<h2>Live HamClock</h2>
+<div class="card">
+  <iframe src="https://www.clearskyinstitute.com/ham/HamClock/" height="650"></iframe>
+</div>
+
+<h2>Solar, POTA, and DX Activity</h2>
+<div class="grid-3">
+  <div class="card">
+    <h3>Solar Data</h3>
+    <pre style="font-size:12px">{{ solar | dump }}</pre>
+  </div>
+  <div class="card">
+    <h3>POTA Spots</h3>
+    <ul>
+    {% for s in pota.slice(0,10) %}
+      <li>{{ s.activator }} — {{ s.reference }} — {{ s.frequency }}</li>
+    {% endfor %}
+    </ul>
+  </div>
+  <div class="card">
+    <h3>DX Spots</h3>
+    <ul>
+    {% for d in dxspots %}
+      <li>{{ d.dx }} heard by {{ d.de }} on {{ d.freq }}</li>
+    {% endfor %}
+    </ul>
+  </div>
+</div>
+
+<h2>Latest Ham Radio Videos (This Week)</h2>
+<div class="grid-3 videos">
+{% for v in youtube %}
+  <div class="card">
+    <a href="{{ v.url }}" target="_blank">
+      <img src="{{ v.thumb }}">
+      <p>{{ v.title }}</p>
+      <small>{{ v.channel }}</small>
+    </a>
+  </div>
+{% endfor %}
+</div>
+
+<h2>APRS Activity — W8EC</h2>
+<div class="card">
+  <iframe src="https://aprs.fi/#!call=W8EC&timerange=3600&tail=3600" height="500"></iframe>
+</div>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ham Radio Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{margin:0;font-family:Segoe UI,Tahoma,sans-serif;background:#0b0f14;color:#e6edf3}
+header{background:#111822;padding:20px;text-align:center;border-bottom:1px solid #1f2a36}
+header h1{margin:0;font-size:28px;letter-spacing:2px;color:#7cc7ff}
+.container{padding:20px;max-width:1400px;margin:auto}
+h2{color:#7cc7ff;margin-top:40px;border-bottom:1px solid #1f2a36;padding-bottom:6px}
+.card{background:#111822;padding:15px;border-radius:8px;box-shadow:0 0 10px rgba(0,0,0,.4)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.videos img{width:100%;border-radius:6px}
+a{color:#9cdcff;text-decoration:none}
+ul{list-style:none;padding:0;margin:0}
+li{padding:4px 0;font-size:14px}
+iframe{width:100%;border:none;border-radius:8px}
+@media(max-width:1000px){.grid-3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><h1>HAM RADIO DASHBOARD</h1></header>
+<div class="container">{{ content | safe }}</div>
+</body>
+</html>

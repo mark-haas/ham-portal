@@ -1,0 +1,13 @@
+{
+  "name": "ham-portal",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^2.0.1",
+    "dotenv": "^16.4.0",
+    "node-fetch": "^2.6.7"
+  }
+}
